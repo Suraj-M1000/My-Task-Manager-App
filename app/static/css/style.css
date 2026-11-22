@@ -1,0 +1,379 @@
+/* =========================
+   Global
+   ========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7fb;
+    color: #212529;
+}
+
+.container {
+    width: min(90%, 1000px);
+    margin: auto;
+}
+
+
+/* =========================
+   Header / Navigation
+   ========================= */
+
+header {
+    background: linear-gradient(to right, #0062e6, #33aeff);
+    color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+.navbar {
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+}
+
+nav a:hover {
+    opacity: 0.75;
+}
+
+
+/* =========================
+   Flash Messages
+   ========================= */
+
+.flash {
+    margin: 20px auto;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    max-width: 800px;
+}
+
+.flash.success {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+.flash.danger {
+    background: #f8d7da;
+    color: #842029;
+}
+
+.flash.info {
+    background: #cff4fc;
+    color: #055160;
+}
+
+
+/* =========================
+   Login / Register
+   ========================= */
+
+.login-box,
+.register-box {
+    width: min(100%, 420px);
+    margin: 60px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.login-box h2,
+.register-box h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 28px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.form-group input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.12);
+}
+
+.login-box p,
+.register-box p {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.login-box a,
+.register-box a {
+    color: #0062e6;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* =========================
+   Buttons
+   ========================= */
+
+.btn {
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease,
+                transform 0.1s ease;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+
+/* =========================
+   Tasks
+   ========================= */
+
+.task-box {
+    width: min(100%, 850px);
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.task-box h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+
+/* Add task form */
+
+.task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.task-form input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 14px;
+    font-size: 15px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    outline: none;
+}
+
+.task-form input[type="text"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.12);
+}
+
+
+/* Task table */
+
+.task-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.task-table th,
+.task-table td {
+    text-align: left;
+    padding: 14px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.task-table th {
+    background: #f8f9fa;
+    font-size: 14px;
+}
+
+.task-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+
+/* Status badges */
+
+.badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.badge.pending {
+    background: #fff3cd;
+    color: #664d03;
+}
+
+.badge.working {
+    background: #cff4fc;
+    color: #055160;
+}
+
+.badge.done {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+
+/* Small button */
+
+.btn-small {
+    font-size: 13px;
+    padding: 7px 12px;
+    border: white;
+    background: #027ee9;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-small:hover {
+    background: #f0f0f0;
+    color: black;
+    border: blue;
+}
+
+
+/* Clear button */
+
+.btn-clear {
+    background: #dc3545;
+    margin-bottom: 15px;
+}
+
+.btn-clear:hover {
+    background: #c82333;
+}
+
+
+/* =========================
+   Empty state
+   ========================= */
+
+.empty-state {
+    text-align: center;
+    padding: 30px 10px;
+    color: #6c757d;
+}
+
+
+/* =========================
+   Footer
+   ========================= */
+
+footer {
+    background: #212529;
+    color: #adb5bd;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 70px;
+}
+
+
+/* =========================
+   Responsive Design
+   ========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        padding: 18px 0;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .login-box,
+    .register-box,
+    .task-box {
+        margin-top: 30px;
+        padding: 22px;
+    }
+
+    .task-form {
+        flex-direction: column;
+    }
+
+    .task-form .btn {
+        width: 100%;
+    }
+
+    .task-table {
+        font-size: 14px;
+    }
+
+    .task-table th,
+    .task-table td {
+        padding: 10px 7px;
+    }
+
+    .task-subtitle {
+    margin-top: -15px;
+    margin-bottom: 25px;
+    color: #6c757d;
+}
+
+}

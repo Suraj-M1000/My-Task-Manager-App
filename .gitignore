@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# SQLite database
+instance/*.db
+
+# IDE
+.vscode/
+.idea/
+

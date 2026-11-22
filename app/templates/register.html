@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}Register | My To-Do App{% endblock %}
+
+{% block content %}
+
+<div class="register-box">
+
+    <h2>Create Account</h2>
+
+    <form method="POST">
+
+        <div class="form-group">
+
+            <label for="username">
+                Username
+            </label>
+
+            <input
+                type="text"
+                name="username"
+                id="username"
+                required
+                autocomplete="username"
+                placeholder="Choose a username">
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="password">
+                Password
+            </label>
+
+            <input
+                type="password"
+                name="password"
+                id="password"
+                required
+                autocomplete="new-password"
+                placeholder="Choose a password">
+
+        </div>
+
+
+        <button type="submit" class="btn">
+            Register
+        </button>
+
+    </form>
+
+
+    <p>
+        Already have an account?
+
+        <a href="{{ url_for('auth.login') }}">
+            Login here
+        </a>
+    </p>
+
+</div>
+
+{% endblock %}
