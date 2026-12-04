@@ -1,4 +1,4 @@
-# To-Do List — My First Flask Project
+# To-Do List — My Starter Project
 
 A simple task management web application built with **Python and Flask**.
 
