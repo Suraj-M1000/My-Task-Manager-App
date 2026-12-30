@@ -89,7 +89,7 @@ Follow these steps to run the application locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone <my-repository-url>
+git clone git clone https://github.com/Suraj-M1000/To-Do-list.git
 cd To-Do-list
 ```
 
